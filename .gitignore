@@ -1,0 +1,8 @@
+__pycache__/
+*.log
+.env
+.DS_Store
+node_modules/
+dataset/
+.npz
+.npy
