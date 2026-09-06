@@ -1,6 +1,6 @@
 # Amazon ML Challenge 2025: Smart Product Pricing
 
-**Authors**: Madhav Dhage, Parijat Goyal, Uday Om Srivastava  
+**Authors**: Madhav Dhage, Parijat Goyal, Uday Om Srivastava and Sarthak Modanwal
 **Final Rank**: **Top 10% (712 / 7,200+)**
 
 ## 1. Project Overview
